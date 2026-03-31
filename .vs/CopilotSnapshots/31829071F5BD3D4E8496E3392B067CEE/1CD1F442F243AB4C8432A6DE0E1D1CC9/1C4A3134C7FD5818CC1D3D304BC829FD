@@ -1,0 +1,1178 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="IT Genius BD - Professional IT Solutions, Web Development, App Development, Software Solutions in Dhaka, Bangladesh" />
+  <meta name="keywords" content="IT company, web development, app development, software, Dhaka, Bangladesh, IT Genius" />
+  <title>IT Genius BD | Professional IT Solutions</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- AOS Animation -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+
+  <!-- Swiper Slider -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <!-- ====== PRELOADER ====== -->
+  <div id="preloader">
+    <div class="preloader-inner">
+      <div class="preloader-logo">
+        <span class="logo-icon"><i class="fas fa-brain"></i></span>
+        <span class="logo-text">IT <span>Genius</span></span>
+      </div>
+      <div class="preloader-bar"><div class="preloader-progress"></div></div>
+    </div>
+  </div>
+
+  <!-- ====== NAVBAR ====== -->
+  <header id="header">
+    <nav class="navbar" id="navbar">
+      <div class="container nav-container">
+        <a href="#home" class="nav-logo">
+          <span class="logo-icon"><i class="fas fa-brain"></i></span>
+          <span class="logo-text">IT <span>Genius</span></span>
+        </a>
+
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+          <li><a href="#team" class="nav-link">Team</a></li>
+          <li><a href="#blog" class="nav-link">Blog</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <a href="tel:01739144141" class="btn btn-outline-nav">
+            <i class="fas fa-phone-alt"></i> Call Us
+          </a>
+          <button class="hamburger" id="hamburger" aria-label="Menu">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ====== HERO SECTION ====== -->
+  <section id="home" class="hero-section">
+    <div class="hero-bg-animation">
+      <div class="hero-particle" id="particles-js"></div>
+      <div class="hero-grid"></div>
+      <div class="hero-glow hero-glow-1"></div>
+      <div class="hero-glow hero-glow-2"></div>
+    </div>
+
+    <div class="container hero-container">
+      <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          <span>Trusted IT Partner in Bangladesh</span>
+        </div>
+        <h1 class="hero-title">
+          We Build <span class="gradient-text">Digital Solutions</span><br />
+          That Drive <span class="gradient-text">Business Growth</span>
+        </h1>
+        <p class="hero-description">
+          IT Genius BD delivers cutting-edge web development, mobile apps, software solutions,
+          and IT consulting services to help your business thrive in the digital age.
+        </p>
+        <div class="hero-cta">
+          <a href="#services" class="btn btn-primary">
+            Explore Services <i class="fas fa-arrow-right"></i>
+          </a>
+          <a href="#portfolio" class="btn btn-ghost">
+            <i class="fas fa-play-circle"></i> View Our Work
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-number" data-count="250">0</span><span>+</span>
+            <span class="stat-label">Projects Done</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-number" data-count="120">0</span><span>+</span>
+            <span class="stat-label">Happy Clients</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-number" data-count="8">0</span><span>+</span>
+            <span class="stat-label">Years Experience</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-number" data-count="15">0</span><span>+</span>
+            <span class="stat-label">Team Members</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual" data-aos="fade-left" data-aos-duration="1200" data-aos-delay="200">
+        <div class="hero-card-container">
+          <div class="floating-card card-1">
+            <i class="fas fa-code"></i>
+            <span>Web Development</span>
+          </div>
+          <div class="floating-card card-2">
+            <i class="fas fa-mobile-alt"></i>
+            <span>Mobile Apps</span>
+          </div>
+          <div class="floating-card card-3">
+            <i class="fas fa-shield-alt"></i>
+            <span>Cyber Security</span>
+          </div>
+          <div class="hero-center-img">
+            <div class="center-ring ring-1"></div>
+            <div class="center-ring ring-2"></div>
+            <div class="center-ring ring-3"></div>
+            <div class="center-icon">
+              <i class="fas fa-brain"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint">
+      <a href="#about">
+        <span>Scroll Down</span>
+        <div class="scroll-arrow"><i class="fas fa-chevron-down"></i></div>
+      </a>
+    </div>
+  </section>
+
+  <!-- ====== MARQUEE STRIP ====== -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span><i class="fas fa-star"></i> Web Development</span>
+      <span><i class="fas fa-star"></i> Mobile App Development</span>
+      <span><i class="fas fa-star"></i> UI/UX Design</span>
+      <span><i class="fas fa-star"></i> Software Solutions</span>
+      <span><i class="fas fa-star"></i> Digital Marketing</span>
+      <span><i class="fas fa-star"></i> IT Consulting</span>
+      <span><i class="fas fa-star"></i> Cyber Security</span>
+      <span><i class="fas fa-star"></i> Cloud Services</span>
+      <span><i class="fas fa-star"></i> Web Development</span>
+      <span><i class="fas fa-star"></i> Mobile App Development</span>
+      <span><i class="fas fa-star"></i> UI/UX Design</span>
+      <span><i class="fas fa-star"></i> Software Solutions</span>
+      <span><i class="fas fa-star"></i> Digital Marketing</span>
+      <span><i class="fas fa-star"></i> IT Consulting</span>
+      <span><i class="fas fa-star"></i> Cyber Security</span>
+      <span><i class="fas fa-star"></i> Cloud Services</span>
+    </div>
+  </div>
+
+  <!-- ====== ABOUT SECTION ====== -->
+  <section id="about" class="about-section section-padding">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visual" data-aos="fade-right" data-aos-duration="1000">
+          <div class="about-img-wrapper">
+            <div class="about-img-bg"></div>
+            <div class="about-img-card">
+              <div class="about-img-icon-grid">
+                <div class="icon-box icon-blue"><i class="fas fa-code"></i></div>
+                <div class="icon-box icon-purple"><i class="fas fa-paint-brush"></i></div>
+                <div class="icon-box icon-green"><i class="fas fa-database"></i></div>
+                <div class="icon-box icon-orange"><i class="fas fa-cloud"></i></div>
+                <div class="icon-box icon-red"><i class="fas fa-shield-alt"></i></div>
+                <div class="icon-box icon-teal"><i class="fas fa-mobile-alt"></i></div>
+              </div>
+            </div>
+            <div class="about-exp-badge">
+              <div class="exp-number">8+</div>
+              <div class="exp-text">Years of<br/>Excellence</div>
+            </div>
+            <div class="about-award-badge">
+              <i class="fas fa-award"></i>
+              <span>Top IT Firm 2024</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content" data-aos="fade-left" data-aos-duration="1000">
+          <div class="section-tag">About IT Genius BD</div>
+          <h2 class="section-title">
+            Your Trusted <span class="gradient-text">Technology Partner</span> in Bangladesh
+          </h2>
+          <p class="about-description">
+            IT Genius BD is a leading technology company based in Dhaka, Bangladesh. We specialize in delivering
+            innovative digital solutions that empower businesses to achieve their goals. With a passionate team
+            of experts, we transform ideas into powerful digital realities.
+          </p>
+          <p class="about-description">
+            From startups to enterprises, we've helped 120+ clients across Bangladesh and beyond to build
+            their digital presence, automate workflows, and scale their operations with technology.
+          </p>
+
+          <div class="about-features">
+            <div class="feature-item">
+              <div class="feature-icon"><i class="fas fa-check-circle"></i></div>
+              <div class="feature-text">
+                <strong>Expert Team</strong>
+                <span>Certified developers, designers & strategists</span>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon"><i class="fas fa-check-circle"></i></div>
+              <div class="feature-text">
+                <strong>Proven Track Record</strong>
+                <span>250+ successful projects delivered on time</span>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon"><i class="fas fa-check-circle"></i></div>
+              <div class="feature-text">
+                <strong>24/7 Support</strong>
+                <span>Dedicated support team always at your service</span>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon"><i class="fas fa-check-circle"></i></div>
+              <div class="feature-text">
+                <strong>Affordable Pricing</strong>
+                <span>Premium quality at competitive prices</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-cta">
+            <a href="#contact" class="btn btn-primary">Get Free Consultation</a>
+            <a href="#portfolio" class="btn btn-outline">View Our Work</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== SERVICES SECTION ====== -->
+  <section id="services" class="services-section section-padding">
+    <div class="services-bg-decoration"></div>
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <div class="section-tag">What We Offer</div>
+        <h2 class="section-title">Our <span class="gradient-text">Premium Services</span></h2>
+        <p class="section-subtitle">We provide end-to-end technology services to help you build, grow, and scale your business in the digital world.</p>
+      </div>
+
+      <div class="services-grid">
+        <!-- Service 1 -->
+        <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="service-icon-wrap icon-gradient-blue">
+            <i class="fas fa-laptop-code"></i>
+          </div>
+          <h3>Web Development</h3>
+          <p>Custom, responsive websites and web applications built with the latest technologies including React, Next.js, Laravel, and more.</p>
+          <ul class="service-list">
+            <li><i class="fas fa-check"></i> Corporate Websites</li>
+            <li><i class="fas fa-check"></i> E-Commerce Platforms</li>
+            <li><i class="fas fa-check"></i> Web Applications</li>
+          </ul>
+          <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="service-icon-wrap icon-gradient-purple">
+            <i class="fas fa-mobile-screen-button"></i>
+          </div>
+          <h3>Mobile App Development</h3>
+          <p>Native and cross-platform mobile applications for iOS and Android that deliver exceptional user experiences.</p>
+          <ul class="service-list">
+            <li><i class="fas fa-check"></i> Android Apps</li>
+            <li><i class="fas fa-check"></i> iOS Apps</li>
+            <li><i class="fas fa-check"></i> React Native Apps</li>
+          </ul>
+          <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="service-icon-wrap icon-gradient-green">
+            <i class="fas fa-cogs"></i>
+          </div>
+          <h3>Custom Software</h3>
+          <p>Tailor-made software solutions designed to automate your business processes and boost operational efficiency.</p>
+          <ul class="service-list">
+            <li><i class="fas fa-check"></i> ERP Systems</li>
+            <li><i class="fas fa-check"></i> CRM Solutions</li>
+            <li><i class="fas fa-check"></i> POS Software</li>
+          </ul>
+          <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <!-- Service 4 -->
+        <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="service-icon-wrap icon-gradient-orange">
+            <i class="fas fa-palette"></i>
+          </div>
+          <h3>UI/UX Design</h3>
+          <p>Beautiful, intuitive designs that captivate your audience and deliver outstanding user experiences across all devices.</p>
+          <ul class="service-list">
+            <li><i class="fas fa-check"></i> Brand Identity</li>
+            <li><i class="fas fa-check"></i> UI Design</li>
+            <li><i class="fas fa-check"></i> Prototyping</li>
+          </ul>
+          <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <!-- Service 5 -->
+        <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="service-icon-wrap icon-gradient-red">
+            <i class="fas fa-chart-line"></i>
+          </div>
+          <h3>Digital Marketing</h3>
+          <p>Data-driven digital marketing strategies to grow your online presence, reach your target audience and drive conversions.</p>
+          <ul class="service-list">
+            <li><i class="fas fa-check"></i> SEO Optimization</li>
+            <li><i class="fas fa-check"></i> Social Media</li>
+            <li><i class="fas fa-check"></i> PPC Campaigns</li>
+          </ul>
+          <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <!-- Service 6 -->
+        <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="service-icon-wrap icon-gradient-teal">
+            <i class="fas fa-cloud-upload-alt"></i>
+          </div>
+          <h3>Cloud & IT Support</h3>
+          <p>Reliable cloud solutions, server management, and 24/7 IT support to keep your business running smoothly.</p>
+          <ul class="service-list">
+            <li><i class="fas fa-check"></i> Cloud Hosting</li>
+            <li><i class="fas fa-check"></i> Server Management</li>
+            <li><i class="fas fa-check"></i> IT Consulting</li>
+          </ul>
+          <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== WHY CHOOSE US ====== -->
+  <section class="why-section section-padding">
+    <div class="container">
+      <div class="why-grid">
+        <div class="why-content" data-aos="fade-right">
+          <div class="section-tag">Why Choose Us</div>
+          <h2 class="section-title">We Deliver <span class="gradient-text">Results</span>, Not Just Code</h2>
+          <p class="section-subtitle" style="text-align:left; max-width:100%">Our approach combines technical excellence with business understanding to deliver solutions that truly make a difference.</p>
+
+          <div class="why-list">
+            <div class="why-item" data-aos="fade-up" data-aos-delay="100">
+              <div class="why-num">01</div>
+              <div class="why-text">
+                <h4>Discovery & Planning</h4>
+                <p>We deeply understand your business goals before writing a single line of code.</p>
+              </div>
+            </div>
+            <div class="why-item" data-aos="fade-up" data-aos-delay="200">
+              <div class="why-num">02</div>
+              <div class="why-text">
+                <h4>Agile Development</h4>
+                <p>Sprint-based delivery ensures you see progress every step of the way.</p>
+              </div>
+            </div>
+            <div class="why-item" data-aos="fade-up" data-aos-delay="300">
+              <div class="why-num">03</div>
+              <div class="why-text">
+                <h4>Quality Assurance</h4>
+                <p>Rigorous testing at every stage to ensure pixel-perfect, bug-free delivery.</p>
+              </div>
+            </div>
+            <div class="why-item" data-aos="fade-up" data-aos-delay="400">
+              <div class="why-num">04</div>
+              <div class="why-text">
+                <h4>Launch & Support</h4>
+                <p>Smooth deployment and ongoing support to keep your product at its best.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="why-visual" data-aos="fade-left">
+          <div class="tech-stack-card">
+            <h4>Technologies We Use</h4>
+            <div class="tech-grid">
+              <div class="tech-item"><i class="fab fa-react"></i><span>React</span></div>
+              <div class="tech-item"><i class="fab fa-node-js"></i><span>Node.js</span></div>
+              <div class="tech-item"><i class="fab fa-laravel"></i><span>Laravel</span></div>
+              <div class="tech-item"><i class="fab fa-python"></i><span>Python</span></div>
+              <div class="tech-item"><i class="fab fa-android"></i><span>Android</span></div>
+              <div class="tech-item"><i class="fab fa-apple"></i><span>iOS</span></div>
+              <div class="tech-item"><i class="fab fa-vuejs"></i><span>Vue.js</span></div>
+              <div class="tech-item"><i class="fab fa-wordpress"></i><span>WordPress</span></div>
+              <div class="tech-item"><i class="fab fa-aws"></i><span>AWS</span></div>
+              <div class="tech-item"><i class="fab fa-docker"></i><span>Docker</span></div>
+              <div class="tech-item"><i class="fab fa-figma"></i><span>Figma</span></div>
+              <div class="tech-item"><i class="fas fa-database"></i><span>MongoDB</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== PORTFOLIO SECTION ====== -->
+  <section id="portfolio" class="portfolio-section section-padding">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <div class="section-tag">Our Work</div>
+        <h2 class="section-title">Recent <span class="gradient-text">Projects</span></h2>
+        <p class="section-subtitle">A glimpse of our latest work across various industries and technologies.</p>
+      </div>
+
+      <div class="portfolio-filter" data-aos="fade-up" data-aos-delay="100">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+        <button class="filter-btn" data-filter="app">Mobile App</button>
+        <button class="filter-btn" data-filter="software">Software</button>
+        <button class="filter-btn" data-filter="design">Design</button>
+      </div>
+
+      <div class="portfolio-grid" id="portfolioGrid">
+        <div class="portfolio-item" data-category="web" data-aos="fade-up" data-aos-delay="100">
+          <div class="portfolio-card">
+            <div class="portfolio-img">
+              <div class="portfolio-placeholder bg-gradient-1">
+                <i class="fas fa-shopping-cart"></i>
+              </div>
+              <div class="portfolio-overlay">
+                <div class="portfolio-overlay-content">
+                  <h4>ShopEase E-Commerce</h4>
+                  <p>Web Development</p>
+                  <a href="#" class="btn btn-sm">View Project</a>
+                </div>
+              </div>
+            </div>
+            <div class="portfolio-info">
+              <span class="portfolio-tag">Web</span>
+              <h4>ShopEase E-Commerce Platform</h4>
+              <p>Full-stack e-commerce solution with payment gateway integration</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-category="app" data-aos="fade-up" data-aos-delay="150">
+          <div class="portfolio-card">
+            <div class="portfolio-img">
+              <div class="portfolio-placeholder bg-gradient-2">
+                <i class="fas fa-heartbeat"></i>
+              </div>
+              <div class="portfolio-overlay">
+                <div class="portfolio-overlay-content">
+                  <h4>HealthCare App</h4>
+                  <p>Mobile App</p>
+                  <a href="#" class="btn btn-sm">View Project</a>
+                </div>
+              </div>
+            </div>
+            <div class="portfolio-info">
+              <span class="portfolio-tag">Mobile App</span>
+              <h4>MedConnect Healthcare App</h4>
+              <p>Doctor appointment & health tracking mobile application</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-category="software" data-aos="fade-up" data-aos-delay="200">
+          <div class="portfolio-card">
+            <div class="portfolio-img">
+              <div class="portfolio-placeholder bg-gradient-3">
+                <i class="fas fa-chart-bar"></i>
+              </div>
+              <div class="portfolio-overlay">
+                <div class="portfolio-overlay-content">
+                  <h4>Business ERP</h4>
+                  <p>Software</p>
+                  <a href="#" class="btn btn-sm">View Project</a>
+                </div>
+              </div>
+            </div>
+            <div class="portfolio-info">
+              <span class="portfolio-tag">Software</span>
+              <h4>SmartBiz ERP System</h4>
+              <p>Complete business management & automation software</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-category="web" data-aos="fade-up" data-aos-delay="100">
+          <div class="portfolio-card">
+            <div class="portfolio-img">
+              <div class="portfolio-placeholder bg-gradient-4">
+                <i class="fas fa-graduation-cap"></i>
+              </div>
+              <div class="portfolio-overlay">
+                <div class="portfolio-overlay-content">
+                  <h4>EduLearn Platform</h4>
+                  <p>Web Development</p>
+                  <a href="#" class="btn btn-sm">View Project</a>
+                </div>
+              </div>
+            </div>
+            <div class="portfolio-info">
+              <span class="portfolio-tag">Web</span>
+              <h4>EduLearn Online Platform</h4>
+              <p>E-learning platform with live classes and course management</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-category="design" data-aos="fade-up" data-aos-delay="150">
+          <div class="portfolio-card">
+            <div class="portfolio-img">
+              <div class="portfolio-placeholder bg-gradient-5">
+                <i class="fas fa-building"></i>
+              </div>
+              <div class="portfolio-overlay">
+                <div class="portfolio-overlay-content">
+                  <h4>Realty Pro</h4>
+                  <p>UI/UX Design</p>
+                  <a href="#" class="btn btn-sm">View Project</a>
+                </div>
+              </div>
+            </div>
+            <div class="portfolio-info">
+              <span class="portfolio-tag">Design</span>
+              <h4>Realty Pro Real Estate</h4>
+              <p>Modern UI/UX design for real estate listing platform</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-category="app" data-aos="fade-up" data-aos-delay="200">
+          <div class="portfolio-card">
+            <div class="portfolio-img">
+              <div class="portfolio-placeholder bg-gradient-6">
+                <i class="fas fa-utensils"></i>
+              </div>
+              <div class="portfolio-overlay">
+                <div class="portfolio-overlay-content">
+                  <h4>FoodRush App</h4>
+                  <p>Mobile App</p>
+                  <a href="#" class="btn btn-sm">View Project</a>
+                </div>
+              </div>
+            </div>
+            <div class="portfolio-info">
+              <span class="portfolio-tag">Mobile App</span>
+              <h4>FoodRush Delivery App</h4>
+              <p>On-demand food delivery app with real-time tracking</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="portfolio-cta" data-aos="fade-up">
+        <a href="#contact" class="btn btn-primary">Start Your Project <i class="fas fa-rocket"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== TESTIMONIALS SECTION ====== -->
+  <section class="testimonials-section section-padding">
+    <div class="testimonials-bg"></div>
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <div class="section-tag">Client Reviews</div>
+        <h2 class="section-title">What Our <span class="gradient-text">Clients Say</span></h2>
+        <p class="section-subtitle">Don't just take our word for it — hear from the businesses we've helped transform.</p>
+      </div>
+
+      <div class="swiper testimonial-swiper" data-aos="fade-up" data-aos-delay="200">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <div class="testimonial-card">
+              <div class="testimonial-quote"><i class="fas fa-quote-left"></i></div>
+              <p class="testimonial-text">IT Genius BD transformed our online presence completely. Their team delivered an outstanding e-commerce platform that boosted our sales by 200%. Truly professional and dedicated!</p>
+              <div class="testimonial-author">
+                <div class="author-avatar bg-blue">R</div>
+                <div class="author-info">
+                  <h5>Rahim Ahmed</h5>
+                  <span>CEO, ShopDhaka Ltd.</span>
+                </div>
+                <div class="testimonial-stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="testimonial-card">
+              <div class="testimonial-quote"><i class="fas fa-quote-left"></i></div>
+              <p class="testimonial-text">The mobile app they developed for our healthcare clinic is exceptional. Patients love it! The team was responsive, creative, and delivered exactly what we envisioned.</p>
+              <div class="testimonial-author">
+                <div class="author-avatar bg-purple">S</div>
+                <div class="author-info">
+                  <h5>Dr. Sadia Islam</h5>
+                  <span>Director, MediCare Clinic</span>
+                </div>
+                <div class="testimonial-stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="testimonial-card">
+              <div class="testimonial-quote"><i class="fas fa-quote-left"></i></div>
+              <p class="testimonial-text">Their ERP solution saved us countless hours of manual work. The IT Genius BD team understood our business deeply and delivered a system that perfectly fits our needs.</p>
+              <div class="testimonial-author">
+                <div class="author-avatar bg-green">K</div>
+                <div class="author-info">
+                  <h5>Karim Uddin</h5>
+                  <span>MD, ProBusiness Solutions</span>
+                </div>
+                <div class="testimonial-stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="testimonial-card">
+              <div class="testimonial-quote"><i class="fas fa-quote-left"></i></div>
+              <p class="testimonial-text">Excellent work on our restaurant website and ordering system. Very professional team with great communication throughout the entire project. Highly recommended!</p>
+              <div class="testimonial-author">
+                <div class="author-avatar bg-orange">N</div>
+                <div class="author-info">
+                  <h5>Nadia Rahman</h5>
+                  <span>Owner, Spice Garden Restaurant</span>
+                </div>
+                <div class="testimonial-stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="testimonial-card">
+              <div class="testimonial-quote"><i class="fas fa-quote-left"></i></div>
+              <p class="testimonial-text">The digital marketing campaign they ran for us generated incredible results. Our website traffic tripled and lead generation improved dramatically. Outstanding ROI!</p>
+              <div class="testimonial-author">
+                <div class="author-avatar bg-teal">T</div>
+                <div class="author-info">
+                  <h5>Tanvir Hossain</h5>
+                  <span>Founder, EduTech Academy</span>
+                </div>
+                <div class="testimonial-stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-pagination"></div>
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== TEAM SECTION ====== -->
+  <section id="team" class="team-section section-padding">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <div class="section-tag">Our People</div>
+        <h2 class="section-title">Meet The <span class="gradient-text">Expert Team</span></h2>
+        <p class="section-subtitle">Passionate professionals dedicated to delivering excellence in every project.</p>
+      </div>
+
+      <div class="team-grid">
+        <div class="team-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="team-img">
+            <div class="team-avatar-bg bg-gradient-1">
+              <i class="fas fa-user-tie"></i>
+            </div>
+            <div class="team-social">
+              <a href="#"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <div class="team-info">
+            <h4>Md. Abdullah Al Mamun</h4>
+            <span>CEO & Founder</span>
+            <p>Visionary leader with 10+ years in IT industry</p>
+          </div>
+        </div>
+
+        <div class="team-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="team-img">
+            <div class="team-avatar-bg bg-gradient-2">
+              <i class="fas fa-code"></i>
+            </div>
+            <div class="team-social">
+              <a href="#"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <div class="team-info">
+            <h4>Farhan Ahmed</h4>
+            <span>Lead Developer</span>
+            <p>Full-stack expert specializing in React & Node.js</p>
+          </div>
+        </div>
+
+        <div class="team-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="team-img">
+            <div class="team-avatar-bg bg-gradient-3">
+              <i class="fas fa-paint-brush"></i>
+            </div>
+            <div class="team-social">
+              <a href="#"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#"><i class="fab fa-dribbble"></i></a>
+              <a href="#"><i class="fab fa-behance"></i></a>
+            </div>
+          </div>
+          <div class="team-info">
+            <h4>Sumaiya Islam</h4>
+            <span>UI/UX Designer</span>
+            <p>Creative designer with an eye for stunning interfaces</p>
+          </div>
+        </div>
+
+        <div class="team-card" data-aos="fade-up" data-aos-delay="400">
+          <div class="team-img">
+            <div class="team-avatar-bg bg-gradient-4">
+              <i class="fas fa-mobile-alt"></i>
+            </div>
+            <div class="team-social">
+              <a href="#"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <div class="team-info">
+            <h4>Rakib Hassan</h4>
+            <span>Mobile Developer</span>
+            <p>Android & iOS expert with 5+ years experience</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== PRICING SECTION ====== -->
+  <section class="pricing-section section-padding">
+    <div class="pricing-bg-glow"></div>
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <div class="section-tag">Pricing Plans</div>
+        <h2 class="section-title">Transparent <span class="gradient-text">Pricing</span></h2>
+        <p class="section-subtitle">Choose a plan that fits your needs. All plans include dedicated support.</p>
+      </div>
+
+      <div class="pricing-grid">
+        <div class="pricing-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="pricing-header">
+            <div class="pricing-icon"><i class="fas fa-seedling"></i></div>
+            <h3>Starter</h3>
+            <div class="pricing-price">
+              <span class="currency">৳</span>
+              <span class="amount">15,000</span>
+              <span class="period">/project</span>
+            </div>
+          </div>
+          <ul class="pricing-features">
+            <li class="included"><i class="fas fa-check"></i> 5-Page Website</li>
+            <li class="included"><i class="fas fa-check"></i> Responsive Design</li>
+            <li class="included"><i class="fas fa-check"></i> Basic SEO Setup</li>
+            <li class="included"><i class="fas fa-check"></i> Contact Form</li>
+            <li class="included"><i class="fas fa-check"></i> 1 Month Support</li>
+            <li class="excluded"><i class="fas fa-times"></i> CMS Integration</li>
+            <li class="excluded"><i class="fas fa-times"></i> E-Commerce</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline pricing-btn">Get Started</a>
+        </div>
+
+        <div class="pricing-card featured" data-aos="fade-up" data-aos-delay="200">
+          <div class="pricing-badge">Most Popular</div>
+          <div class="pricing-header">
+            <div class="pricing-icon"><i class="fas fa-rocket"></i></div>
+            <h3>Professional</h3>
+            <div class="pricing-price">
+              <span class="currency">৳</span>
+              <span class="amount">45,000</span>
+              <span class="period">/project</span>
+            </div>
+          </div>
+          <ul class="pricing-features">
+            <li class="included"><i class="fas fa-check"></i> 15-Page Website</li>
+            <li class="included"><i class="fas fa-check"></i> CMS Integration</li>
+            <li class="included"><i class="fas fa-check"></i> Advanced SEO</li>
+            <li class="included"><i class="fas fa-check"></i> E-Commerce Ready</li>
+            <li class="included"><i class="fas fa-check"></i> 3 Months Support</li>
+            <li class="included"><i class="fas fa-check"></i> Performance Optimization</li>
+            <li class="excluded"><i class="fas fa-times"></i> Custom Integrations</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary pricing-btn">Get Started</a>
+        </div>
+
+        <div class="pricing-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="pricing-header">
+            <div class="pricing-icon"><i class="fas fa-crown"></i></div>
+            <h3>Enterprise</h3>
+            <div class="pricing-price">
+              <span class="currency">৳</span>
+              <span class="amount">Custom</span>
+            </div>
+          </div>
+          <ul class="pricing-features">
+            <li class="included"><i class="fas fa-check"></i> Unlimited Pages</li>
+            <li class="included"><i class="fas fa-check"></i> Custom Development</li>
+            <li class="included"><i class="fas fa-check"></i> API Integrations</li>
+            <li class="included"><i class="fas fa-check"></i> Dedicated Team</li>
+            <li class="included"><i class="fas fa-check"></i> 12 Months Support</li>
+            <li class="included"><i class="fas fa-check"></i> Security Audit</li>
+            <li class="included"><i class="fas fa-check"></i> Cloud Deployment</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline pricing-btn">Contact Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== BLOG SECTION ====== -->
+  <section id="blog" class="blog-section section-padding">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <div class="section-tag">Latest News</div>
+        <h2 class="section-title">From Our <span class="gradient-text">Blog</span></h2>
+        <p class="section-subtitle">Stay updated with the latest trends, insights and news from the tech world.</p>
+      </div>
+
+      <div class="blog-grid">
+        <div class="blog-card featured-blog" data-aos="fade-up" data-aos-delay="100">
+          <div class="blog-img">
+            <div class="blog-placeholder bg-gradient-1">
+              <i class="fas fa-robot"></i>
+            </div>
+            <span class="blog-category">AI & Technology</span>
+          </div>
+          <div class="blog-content">
+            <div class="blog-meta">
+              <span><i class="fas fa-calendar"></i> December 15, 2024</span>
+              <span><i class="fas fa-user"></i> IT Genius Team</span>
+            </div>
+            <h3><a href="#">How AI is Revolutionizing Business Operations in 2025</a></h3>
+            <p>Artificial intelligence is no longer a futuristic concept — it's reshaping how businesses operate, make decisions, and serve customers...</p>
+            <a href="#" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="blog-card" data-aos="fade-up" data-aos-delay="150">
+          <div class="blog-img">
+            <div class="blog-placeholder bg-gradient-3">
+              <i class="fas fa-mobile-alt"></i>
+            </div>
+            <span class="blog-category">Mobile Dev</span>
+          </div>
+          <div class="blog-content">
+            <div class="blog-meta">
+              <span><i class="fas fa-calendar"></i> December 10, 2024</span>
+            </div>
+            <h3><a href="#">Top 5 Reasons Your Business Needs a Mobile App in 2025</a></h3>
+            <p>Mobile apps have become essential for businesses looking to stay competitive and serve customers better...</p>
+            <a href="#" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="blog-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="blog-img">
+            <div class="blog-placeholder bg-gradient-5">
+              <i class="fas fa-shield-alt"></i>
+            </div>
+            <span class="blog-category">Cyber Security</span>
+          </div>
+          <div class="blog-content">
+            <div class="blog-meta">
+              <span><i class="fas fa-calendar"></i> December 5, 2024</span>
+            </div>
+            <h3><a href="#">Essential Cybersecurity Practices Every Business Must Follow</a></h3>
+            <p>Cyber threats are growing rapidly. Protect your business with these essential security practices and strategies...</p>
+            <a href="#" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== CTA SECTION ====== -->
+  <section class="cta-section">
+    <div class="cta-bg-animation">
+      <div class="cta-glow-1"></div>
+      <div class="cta-glow-2"></div>
+    </div>
+    <div class="container">
+      <div class="cta-content" data-aos="zoom-in">
+        <div class="cta-icon"><i class="fas fa-rocket"></i></div>
+        <h2>Ready to Transform Your Business?</h2>
+        <p>Let's build something amazing together. Get a free consultation and project estimate today.</p>
+        <div class="cta-buttons">
+          <a href="#contact" class="btn btn-white">Get Free Quote <i class="fas fa-arrow-right"></i></a>
+          <a href="tel:01739144141" class="btn btn-outline-white"><i class="fas fa-phone"></i> Call Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== CONTACT SECTION ====== -->
+  <section id="contact" class="contact-section section-padding">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <div class="section-tag">Get In Touch</div>
+        <h2 class="section-title">Contact <span class="gradient-text">Us</span></h2>
+        <p class="section-subtitle">Have a project in mind? We'd love to hear about it. Let's talk!</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info" data-aos="fade-right" data-aos-duration="1000">
+          <div class="contact-card">
+            <div class="contact-item">
+              <div class="contact-icon-wrap">
+                <i class="fas fa-map-marker-alt"></i>
+              </div>
+              <div class="contact-details">
+                <h5>Our Office</h5>
+                <p>House # 328, Shohid Biplob Shoroni,<br />East Nakhal Para, Tejgaon<br />Cross: Shopno Super Shop<br />Dhaka - 1215, Bangladesh</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon-wrap">
+                <i class="fas fa-phone-alt"></i>
+              </div>
+              <div class="contact-details">
+                <h5>Phone</h5>
+                <p><a href="tel:+8801739144141">+880 1739-144141</a></p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon-wrap">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <div class="contact-details">
+                <h5>Email</h5>
+                <p><a href="mailto:info.itgeniusbd@gmail.com">info.itgeniusbd@gmail.com</a></p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon-wrap">
+                <i class="fas fa-clock"></i>
+              </div>
+              <div class="contact-details">
+                <h5>Working Hours</h5>
+                <p>Saturday – Thursday<br />9:00 AM – 7:00 PM</p>
+              </div>
+            </div>
+
+            <div class="contact-social">
+              <h5>Follow Us</h5>
+              <div class="social-links">
+                <a href="#" class="social-btn facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="social-btn twitter"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="social-btn linkedin"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" class="social-btn instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="social-btn youtube"><i class="fab fa-youtube"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap" data-aos="fade-left" data-aos-duration="1000">
+          <form class="contact-form" id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Your Name *</label>
+                <input type="text" id="name" name="name" placeholder="John Doe" required />
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" placeholder="john@example.com" required />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="+880 1XXX-XXXXXX" />
+              </div>
+              <div class="form-group">
+                <label for="service">Service Needed</label>
+                <select id="service" name="service">
+                  <option value="">Select a Service</option>
+                  <option>Web Development</option>
+                  <option>Mobile App Development</option>
+                  <option>Custom Software</option>
+                  <option>UI/UX Design</option>
+                  <option>Digital Marketing</option>
+                  <option>Cloud & IT Support</option>
+                  <option>Other</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject *</label>
+              <input type="text" id="subject" name="subject" placeholder="Project Discussion" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Message *</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell us about your project..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              Send Message <i class="fas fa-paper-plane"></i>
+            </button>
+            <div class="form-success" id="formSuccess">
+              <i class="fas fa-check-circle"></i>
+              <span>Thank you! Your message has been sent. We'll get back to you shortly.</span>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <!-- Google Maps -->
+      <div class="map-section" data-aos="fade-up" data-aos-delay="200">
+        <div class="map-wrapper">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3651.0!2d90.3938!3d23.7709!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjPCsDQ2JzE1LjIiTiA5MMKwMjMnMzcuNiJF!5e0!3m2!1sen!2sbd!4v1234567890"
+            width="100%"
+            height="400"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="IT Genius BD Office Location">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== FOOTER ====== -->
+  <footer class="footer">
+    <div class="footer-main">
+      <div class="container">
+        <div class="footer-grid">
+          <!-- Brand -->
+          <div class="footer-brand">
+            <a href="#home" class="nav-logo footer-logo">
+              <span class="logo-icon"><i class="fas fa-brain"></i></span>
+              <span class="logo-text">IT <span>Genius</span></span>
+            </a>
+            <p>Your trusted technology partner for innovative digital solutions. We help businesses grow in the digital age.</p>
+            <div class="footer-social">
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+
+          <!-- Quick Links -->
+          <div class="footer-links">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#home"><i class="fas fa-chevron-right"></i> Home</a></li>
+              <li><a href="#about"><i class="fas fa-chevron-right"></i> About Us</a></li>
+              <li><a href="#services"><i class="fas fa-chevron-right"></i> Services</a></li>
+              <li><a href="#portfolio"><i class="fas fa-chevron-right"></i> Portfolio</a></li>
+              <li><a href="#team"><i class="fas fa-chevron-right"></i> Our Team</a></li>
+              <li><a href="#blog"><i class="fas fa-chevron-right"></i> Blog</a></li>
+              <li><a href="#contact"><i class="fas fa-chevron-right"></i> Contact</a></li>
+            </ul>
+          </div>
+
+          <!-- Services -->
+          <div class="footer-links">
+            <h4>Our Services</h4>
+            <ul>
+              <li><a href="#services"><i class="fas fa-chevron-right"></i> Web Development</a></li>
+              <li><a href="#services"><i class="fas fa-chevron-right"></i> Mobile App Dev</a></li>
+              <li><a href="#services"><i class="fas fa-chevron-right"></i> Custom Software</a></li>
+              <li><a href="#services"><i class="fas fa-chevron-right"></i> UI/UX Design</a></li>
+              <li><a href="#services"><i class="fas fa-chevron-right"></i> Digital Marketing</a></li>
+              <li><a href="#services"><i class="fas fa-chevron-right"></i> Cloud Services</a></li>
+              <li><a href="#services"><i class="fas fa-chevron-right"></i> IT Consulting</a></li>
+            </ul>
+          </div>
+
+          <!-- Contact Info -->
+          <div class="footer-contact">
+            <h4>Contact Info</h4>
+            <div class="footer-contact-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <span>House # 328, Shohid Biplob Shoroni, East Nakhal Para, Tejgaon, Dhaka 1215</span>
+            </div>
+            <div class="footer-contact-item">
+              <i class="fas fa-phone-alt"></i>
+              <a href="tel:+8801739144141">+880 1739-144141</a>
+            </div>
+            <div class="footer-contact-item">
+              <i class="fas fa-envelope"></i>
+              <a href="mailto:info.itgeniusbd@gmail.com">info.itgeniusbd@gmail.com</a>
+            </div>
+            <div class="footer-newsletter">
+              <h5>Newsletter</h5>
+              <div class="newsletter-form">
+                <input type="email" placeholder="Your email address" />
+                <button type="submit"><i class="fas fa-paper-plane"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <div class="footer-bottom-content">
+          <p>&copy; <span id="currentYear"></span> <strong>IT Genius BD</strong>. All Rights Reserved.</p>
+          <div class="footer-bottom-links">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Cookie Policy</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ====== BACK TO TOP ====== -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
